@@ -1,7 +1,6 @@
 # Bonjour, je suis Tom Vernier-Fétu
 
 <p align="center">
-  <b>Admis à l'ENI École Informatique | Recherche d'alternance Bac+2 : TSSR ou Développeur Full-Stack</b><br>
   Angers, Pays de la Loire, France
 </p>
 
